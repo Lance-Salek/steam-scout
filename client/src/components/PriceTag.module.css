@@ -1,0 +1,38 @@
+.price {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.large {
+  font-size: 1.35rem;
+  gap: 12px;
+}
+
+.unavailable {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.discount {
+  background: var(--sale-bg);
+  color: var(--sale-text);
+  border-radius: 4px;
+  padding: 1px 6px;
+  font-size: 0.85em;
+  font-weight: 700;
+}
+
+.amounts {
+  display: inline-flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.original {
+  color: var(--text-muted);
+  font-size: 0.72em;
+  font-weight: 500;
+}

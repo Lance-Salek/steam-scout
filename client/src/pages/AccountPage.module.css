@@ -1,0 +1,131 @@
+.page {
+  max-width: 780px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.page > h1 {
+  font-size: 1.6rem;
+}
+
+.authWrap {
+  display: flex;
+  justify-content: center;
+  padding-top: 24px;
+}
+
+.auth {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 28px;
+}
+
+.auth h1 {
+  font-size: 1.4rem;
+  margin-top: 6px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.row2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.option {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 16px 0;
+  border-top: 1px solid var(--border);
+}
+
+.option:first-of-type {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.option h3 {
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+}
+
+.option p {
+  font-size: 0.9rem;
+}
+
+.inline {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.discordButton {
+  background: #5865f2;
+  border-color: #5865f2;
+  color: #fff;
+}
+
+.discordButton:hover {
+  background: #6b76f4 !important;
+}
+
+.testRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.alerts {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 0.9rem;
+}
+
+.alerts li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.alerts a:hover {
+  color: var(--accent-hover);
+}
+
+.danger {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+@media (max-width: 600px) {
+  .row2 {
+    grid-template-columns: 1fr;
+  }
+
+  .option {
+    flex-direction: column;
+  }
+
+  .alerts li {
+    flex-direction: column;
+    gap: 2px;
+  }
+}
