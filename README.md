@@ -1,5 +1,7 @@
 # Steam Scout
 
+**Live demo: [steam-scout-one.vercel.app](https://steam-scout-one.vercel.app)**
+
 A web app for finding Steam games worth buying. Search any game to see its Steam and Metacritic scores, a summary of what players say, live and historical player counts, and similar games. Save games to a wishlist and get a Discord message when one goes on sale. An advisor recommends games from a short questionnaire or a plain-language description.
 
 ![Home page](docs/home.jpg)
